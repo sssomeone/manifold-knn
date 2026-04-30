@@ -52,8 +52,6 @@ If you find our work useful in your research, please consider citing:
 For questions or discussions, feel free to reach out:
 
 - **Pengfei Wang** — pengfei1998@foxmail.com
-- **Shiqing Xin** (corresponding author) — xinshiqing@sdu.edu.cn
-- **Changhe Tu** (corresponding author) — chtu@sdu.edu.cn
 
 ## Acknowledgments
 
